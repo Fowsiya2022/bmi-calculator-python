@@ -23,4 +23,12 @@ This program takes user input (name, height, and weight), calculates BMI, and cl
 3. Run the program:
 
 
-python bmi_calculator.py
+## 💻 Code Preview
+
+```python
+name = input("Enter your name: ")
+weight = float(input("Enter your weight in pounds: "))
+height = float(input("Enter your height in inches: "))
+
+bmi = (weight * 703) / (height ** 2)
+print(f"Your BMI is: {bmi:.2f}")
